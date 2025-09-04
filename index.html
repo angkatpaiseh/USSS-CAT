@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>USSS Counter Assault Team</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #f5f5f5;
+        color: #222;
+    }
+    header {
+        background-color: #1a1a1a;
+        color: #fff;
+        padding: 20px 40px;
+        text-align: center;
+    }
+    header h1 {
+        margin: 0;
+        font-size: 28px;
+        letter-spacing: 1px;
+    }
+    header p {
+        margin: 5px 0 0;
+        font-size: 14px;
+        color: #ffcc00;
+        font-weight: bold;
+    }
+    nav {
+        background-color: #2a2a2a;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    nav a {
+        color: #fff;
+        text-decoration: none;
+        padding: 15px 20px;
+        display: block;
+        font-weight: bold;
+        font-size: 14px;
+        cursor: pointer;
+    }
+    nav a:hover {
+        background-color: #444;
+    }
+    main {
+        padding: 40px;
+        max-width: 1000px;
+        margin: auto;
+    }
+    section {
+        display: none; /* hidden by default */
+    }
+    section.active {
+        display: block; /* show when active */
+    }
+    h2 {
+        font-size: 22px;
+        margin-bottom: 15px;
+        border-bottom: 2px solid #222;
+        display: inline-block;
+        padding-bottom: 5px;
+    }
+    textarea {
+        width: 100%;
+        height: 200px;
+        padding: 10px;
+        font-family: monospace;
+        font-size: 14px;
+    }
+    a.map-link {
+        display: block;
+        margin: 10px 0;
+        font-weight: bold;
+        color: #1a1a1a;
+        text-decoration: underline;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>United States Secret Service Counter Assault Team</h1>
+    <p>CONFIDENTIAL INFORMATION, AUTHORIZED PERSONNEL ONLY</p>
+</header>
+
+<nav>
+    <a onclick="showSection('home')">Home</a>
+    <a onclick="showSection('map')">Map</a>
+    <a onclick="showSection('photos')">Photos</a>
+    <a onclick="showSection('timeline')">Event Timeline</a>
+    <a onclick="showSection('equipment')">Equipment</a>
+    <a onclick="showSection('briefing')">Briefing/Notes</a>
+</nav>
+
+<main>
+    <!-- Home Section -->
+    <section id="home" class="active">
+        <h2>Home</h2>
+        <p>ANGKAT PAISEH</p>
+    </section>
+
+    <!-- Map Section -->
+    <section id="map">
+        <h2>Event Map</h2>
+        <a href="https://static.helpjuice.com/helpjuice_production/uploads/upload/image/4287/direct/1753891640889/20250728_Technical%20Guide%20%5BOverview%20Floorplans%5D" class="map-link" target="_blank">Suntec</a>
+        <a href="https://www.marinabaysands.com/content/dam/singapore/marinabaysands/master/main/home/meetings/amenities-services/facts-figures-floorplans/conventions-upgrade-and-be-rewarded-conventions-hall-floor-plans.pdf" class="map-link" target="_blank">Marina Bay Sands</a>
+    </section>
+
+    <!-- Photos Section -->
+    <section id="photos">
+        <h2>Photos</h2>
+        <p><a href="https://drive.google.com/drive/folders/1HJw6U0zD50oUYOFpEvY2v54-uMOORv94" target="_blank">Click here to view event photos</a></p>
+    </section>
+
+    <!-- Event Timeline Section -->
+    <section id="timeline">
+        <h2>Event Timeline</h2>
+        <textarea placeholder="Shared event updates (everyone can edit)"></textarea>
+    </section>
+
+    <!-- Equipment Section -->
+    <section id="equipment">
+        <h2>Equipment Checklist</h2>
+        <textarea placeholder="Your personal equipment notes (private)"></textarea>
+    </section>
+
+    <!-- Briefing/Notes Section -->
+    <section id="briefing">
+        <h2>Briefing & Notes</h2>
+        <textarea placeholder="Confidential briefing notes"></textarea>
+    </section>
+</main>
+
+<script>
+function showSection(id){
+    const sections = document.querySelectorAll('main section');
+    sections.forEach(sec => sec.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>
